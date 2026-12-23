@@ -1,1 +1,4 @@
-Ce projet me permet de découvrir les commandes de base de Git.
+## Présentation
+
+Je suis Asma, diplômée en développement digital Full Stack.
+Je découvre actuellement Git et GitHub.
